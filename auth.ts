@@ -12,6 +12,7 @@ export const {
   // https://github.com/nextauthjs/next-auth/issues/9493#issuecomment-1871601543
   adapter: PrismaAdapter(prisma),
   session: { strategy: "jwt" },
+  trustHost: true,
   pages: {
     // signIn: "/login",
     // error: "/auth/error",
