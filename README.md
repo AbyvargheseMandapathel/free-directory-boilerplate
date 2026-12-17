@@ -114,3 +114,67 @@ This project was inspired by [@miickasmt](https://twitter.com/miickasmt)'s [next
 ## ⭐ Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=javayhu/free-directory-boilerplate&type=Date)](https://star-history.com/#javayhu/free-directory-boilerplate&Date)
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** TypeScript
+- **Key dependencies:** @auth/prisma-adapter, @emotion/is-prop-valid, @formatjs/intl-localematcher, @giscus/react, @hookform/resolvers, @next/third-parties, @openpanel/nextjs, @portabletext/react, @prisma/client, @radix-ui/react-accessible-icon, @radix-ui/react-accordion, @radix-ui/react-alert-dialog
+- **Last updated:** 2026-09-06
+- **License:** MIT License
+
+### Project structure
+
+- `.commitlintrc.json`
+- `.env.example`
+- `.eslintrc.json`
+- `.gitignore`
+- `.husky/`
+- `.nvmrc`
+- `.prettierignore`
+- `Dockerfile`
+- `LICENSE.md`
+- `actions/`
+- `app/`
+- `assets/`
+- `auth.config.ts`
+- `auth.ts`
+- `components.json`
+- `components/`
+- `config/`
+- `content/`
+- `contentlayer.config.ts`
+- `dictionaries/`
+- `docker-compose.yml`
+- `env.mjs`
+- `get-dictionary.ts`
+- `hooks/`
+- `i18n-config.ts`
+- `images/`
+- `languages.js`
+- `languages.json`
+- `lib/`
+- `middleware.ts`
+- `next.config.docker.js`
+- `next.config.js`
+- `package.json`
+- `pnpm-lock.yaml`
+- `postcss.config.js`
+- `prettier.config.js`
+- `prisma/`
+- `public/`
+- `resources/`
+- `routes.ts`
+- `sanity.types.ts`
+- `sanity/`
+- `styles/`
+- `tailwind.config.ts`
+- `tsconfig.json`
+- `types/`
+
+### Getting started
+
+```bash
+npm install
+npm start
+```
